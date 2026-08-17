@@ -1,0 +1,8 @@
+Fleet – Driver : 1-N
+Driver – Car   : N-N
+
+Bảng đặt khóa ngoại: Bảng Driver chứa cột fleet_id
+Vì bảng Driver là bảng con quan hệ 1-N
+Khi một tài xế chỉ thuộc về duy nhất một đội xe, việc đặt khóa ngoại fleet_id ở bảng Driver sẽ đảm bảo chuẩn hóa dữ liệu, tránh trùng lặp và dễ dàng truy vấn đội xe quản lý tài xế đó
+
+Thông qua tham số secondary="bookings"
